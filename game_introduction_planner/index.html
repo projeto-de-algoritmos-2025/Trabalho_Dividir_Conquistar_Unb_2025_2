@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quest Planner - Closest Pair Algorithm</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🗺️ Quest Introduction Planner</h1>
+            <p>Click on the map to place quest locations, then find the closest pairs!</p>
+        </header>
+
+        <div class="main-content">
+            <div class="map-section">
+                <canvas id="questMap" width="800" height="600"></canvas>
+                <div class="controls">
+                    <button id="findClosestBtn" class="btn-primary">🔍 Find Closest Pairs</button>
+                    <button id="findDensestBtn" class="btn-primary">📍 Find Densest Section</button>
+                    <button id="clearBtn" class="btn-secondary">🗑️ Clear Map</button>
+                    <button id="resetBtn" class="btn-secondary">↺ Reset Visualization</button>
+                </div>
+            </div>
+
+            <div class="info-section">
+                <div class="stats-panel">
+                    <h3>📊 Statistics</h3>
+                    <div class="stat-item">
+                        <span class="stat-label">Quests Placed:</span>
+                        <span id="questCount" class="stat-value">0</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-label">Closest Distance:</span>
+                        <span id="closestDistance" class="stat-value">-</span>
+                    </div>
+                </div>
+
+                <div class="steps-panel">
+                    <h3>🔄 Algorithm Steps</h3>
+                    <div id="algorithmSteps" class="steps-container">
+                        <p class="placeholder">Click "Find Closest Pairs" to see the algorithm in action!</p>
+                    </div>
+                </div>
+
+                <div class="results-panel">
+                    <h3>✨ Closest Pairs Found</h3>
+                    <div id="closestPairs" class="pairs-container">
+                        <p class="placeholder">Results will appear here...</p>
+                    </div>
+                </div>
+
+                <div class="density-panel">
+                    <h3>🎯 Densest Quest Section</h3>
+                    <div id="densityResults" class="density-container">
+                        <p class="placeholder">Click "Find Densest Section" to analyze quest distribution!</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="algorithm.js"></script>
+    <script src="median.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
